@@ -362,7 +362,7 @@ a {
 
 .about-grid {
     display: grid;
-    grid-template-columns: 0.65fr 1.35fr;
+    grid-template-columns: 0.75fr 1.25fr;
     gap: 55px;
     align-items: stretch;
 }
